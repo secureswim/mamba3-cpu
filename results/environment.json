@@ -1,0 +1,12 @@
+{
+  "os": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "cpu_affinity": [
+    0
+  ],
+  "started_local": "2026-11-25T15:29:35+0530",
+  "ram_bytes": 33752997888,
+  "free_at_start": 10532892672,
+  "numpy": "2.4.6",
+  "power_plugged": true
+}

@@ -1,0 +1,2 @@
+identity lane: 1000 steps passed, SIMD=0
+identity lane: 1000 steps passed, SIMD=1
